@@ -106,10 +106,20 @@ A privacy-first, multilingual platform for browser-based file conversion and pro
 
 ## 📊 GitHub Statistics
 
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EngZaanin&theme=github)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EngZaanin&theme=github_dark">
+  <img alt="GitHub Profile Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EngZaanin&theme=github">
+</picture>
 
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EngZaanin&theme=github)
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EngZaanin&theme=github)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EngZaanin&theme=github_dark">
+  <img alt="GitHub Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EngZaanin&theme=github">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EngZaanin&theme=github_dark">
+  <img alt="Top Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EngZaanin&theme=github">
+</picture>
 
 ## 🔥 GitHub Streak
 
@@ -117,19 +127,18 @@ A privacy-first, multilingual platform for browser-based file conversion and pro
 
 ## 📈 Contribution Activity
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=EngZaanin&theme=github-compact&hide_border=true)
-
-<!--
-Enable the snake workflow before uncommenting this section.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=EngZaanin&theme=github-dark&hide_border=true">
+  <img alt="Contribution Activity" src="https://github-readme-activity-graph.vercel.app/graph?username=EngZaanin&theme=github-compact&hide_border=true">
+</picture>
 
 ## 🐍 Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EngZaanin/EngZaanin/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EngZaanin/EngZaanin/output/github-snake.svg">
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/EngZaanin/EngZaanin/output/github-snake.svg">
+  <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/EngZaanin/EngZaanin/output/github-snake.svg">
 </picture>
--->
 
 ## 📫 Connect With Me
 
