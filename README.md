@@ -5,7 +5,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/engzaanin/)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-6332-9818)
-[![Website](https://img.shields.io/badge/Files%20Converter-238636?style=for-the-badge)](https://filesconv.online)
 
 ![Profile views](https://komarev.com/ghpvc/?username=EngZaanin&color=2f81f7&style=flat-square)
 
@@ -73,14 +72,8 @@ My background combines test automation, software verification, technical project
 | Technical Projects Manager | Unit One Group | 2021–2022 |
 | Software Verification Engineer | Unit One Group — NVIDIA | 2020–2021 |
 | Software Verification & QA Engineer | Unit One Group — Mellanox Technologies | 2017–2020 |
-| Software Engineer — QA | Effects | 2016 |
-| Java Developer | DZ Smart Net | 2016 |
 
 ## 🎓 Education
-
-- **M.Sc. in Computer Engineering**
-  - Islamic University of Gaza
-  - 2025–Present
 
 - **Bachelor's Degree in Software Engineering**
   - University of Palestine
@@ -91,7 +84,6 @@ My background combines test automation, software verification, technical project
 | Training | Provider |
 |---|---|
 | Python Programming | Coursera |
-| Java Programming | Coursera |
 | Scrum Master & Agile Practices | Udemy |
 | Engineering Project Management | Udemy |
 | CCNA / Networking Fundamentals | Mellanox Technologies |
@@ -144,7 +136,6 @@ A privacy-first, multilingual platform for browser-based file conversion and pro
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/engzaanin/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eng.zaanin@gmail.com)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-6332-9818)
 
 ---
 
